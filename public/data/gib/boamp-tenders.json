@@ -1,7 +1,7 @@
 {
   "source": "BOAMP / DILA API ouverte",
   "sourceUrl": "https://boamp-datadila.opendatasoft.com/explore/dataset/boamp/api/",
-  "generatedAt": "2026-12-03T11:40:00.294Z",
+  "generatedAt": "2026-12-04T18:02:16.174Z",
   "department": "972",
   "keywords": [
     "menuiserie",
@@ -20,9 +20,35 @@
     "rénovation",
     "second oeuvre"
   ],
-  "totalCount": 5,
-  "count": 5,
+  "totalCount": 6,
+  "count": 6,
   "items": [
+    {
+      "source": "BOAMP / DILA API ouverte",
+      "sourceId": "26-117820",
+      "organism": "Université des Antilles",
+      "platform": "BOAMP",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117820",
+      "object": "Mpt2026-10 Rénovation lourde énergétique du bâtiment Sciences (S) du Campus de Schoelcher en Martinique - Programme 348 : Te2024-4633",
+      "lot": "Gros oeuvre, Charpente, Etanchéité, Ascenseur, Ventilation",
+      "deadline": "2027-01-15",
+      "publishedAt": "2026-12-04",
+      "commune": "Martinique",
+      "visitRequired": "A verifier dans le DCE",
+      "documents": "Avis BOAMP. Telecharger le DCE sur le profil acheteur indique.",
+      "score": 6,
+      "priority": "medium",
+      "nextAction": "Ouvrir l avis BOAMP, identifier le profil acheteur, telecharger le DCE et verifier les lots menuiserie.",
+      "contact": {
+        "email": "",
+        "phone": "+33 590483324",
+        "contactName": "Cellule Marches publics",
+        "buyerCity": "POINTE A PITRE",
+        "buyerPostalCode": "97157",
+        "buyerProfileUrl": ""
+      },
+      "notes": "Descripteurs : Gros oeuvre, Charpente, Etanchéité, Ascenseur, Ventilation | Type marche : Travaux | Procedure : Procédure Ouverte | Tel acheteur : +33 590483324"
+    },
     {
       "source": "BOAMP / DILA API ouverte",
       "sourceId": "26-113920",
