@@ -1,7 +1,7 @@
 {
   "source": "BOAMP / DILA API ouverte",
   "sourceUrl": "https://boamp-datadila.opendatasoft.com/explore/dataset/boamp/api/",
-  "generatedAt": "2026-12-07T22:56:19.639Z",
+  "generatedAt": "2026-12-08T21:25:03.860Z",
   "department": "972",
   "keywords": [
     "menuiserie",
@@ -20,9 +20,35 @@
     "rénovation",
     "second oeuvre"
   ],
-  "totalCount": 4,
-  "count": 4,
+  "totalCount": 5,
+  "count": 5,
   "items": [
+    {
+      "source": "BOAMP / DILA API ouverte",
+      "sourceId": "26-118376",
+      "organism": "Ville de Bouillante",
+      "platform": "BOAMP",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118376",
+      "object": "Rénovation énergétique, accessibilité et sécurisation de l'hôtel de ville de Bouillante",
+      "lot": "Ascenseur, Climatisation, Electricité (travaux), Gros oeuvre",
+      "deadline": "2027-01-11",
+      "publishedAt": "2026-12-07",
+      "commune": "Martinique",
+      "visitRequired": "A verifier dans le DCE",
+      "documents": "Avis BOAMP. Telecharger le DCE sur le profil acheteur indique.",
+      "score": 6,
+      "priority": "medium",
+      "nextAction": "Ouvrir l avis BOAMP, identifier le profil acheteur, telecharger le DCE et verifier les lots menuiserie.",
+      "contact": {
+        "email": "guy-daniel.felix@ville-bouillante.fr",
+        "phone": "+59 0690697544",
+        "contactName": "Service technique",
+        "buyerCity": "BOUILLANTE",
+        "buyerPostalCode": "97125",
+        "buyerProfileUrl": "www.marches-securises.fr"
+      },
+      "notes": "Descripteurs : Ascenseur, Climatisation, Electricité (travaux), Gros oeuvre | Type marche : Travaux | Procedure : Procédure Ouverte | Email acheteur : guy-daniel.felix@ville-bouillante.fr | Tel acheteur : +59 0690697544 | Profil acheteur : www.marches-securises.fr"
+    },
     {
       "source": "BOAMP / DILA API ouverte",
       "sourceId": "26-117820",
