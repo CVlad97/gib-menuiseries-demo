@@ -1,7 +1,7 @@
 {
   "source": "BOAMP / DILA API ouverte",
   "sourceUrl": "https://boamp-datadila.opendatasoft.com/explore/dataset/boamp/api/",
-  "generatedAt": "2026-12-08T21:25:03.860Z",
+  "generatedAt": "2026-12-10T00:08:06.974Z",
   "department": "972",
   "keywords": [
     "menuiserie",
@@ -20,9 +20,35 @@
     "rénovation",
     "second oeuvre"
   ],
-  "totalCount": 5,
-  "count": 5,
+  "totalCount": 6,
+  "count": 6,
   "items": [
+    {
+      "source": "BOAMP / DILA API ouverte",
+      "sourceId": "26-118356",
+      "organism": "VILLE DE FORT-DE-FRANCE",
+      "platform": "BOAMP",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118356",
+      "object": "Maîtrise d'uvre pour la rénovation du bâtiment E et kiosque du Parc Culturel Aimé Césaire.",
+      "lot": "Ingénierie",
+      "deadline": "2027-01-11",
+      "publishedAt": "2026-12-09",
+      "commune": "Martinique",
+      "visitRequired": "A verifier dans le DCE",
+      "documents": "Avis BOAMP. Telecharger le DCE sur le profil acheteur indique.",
+      "score": 5,
+      "priority": "medium",
+      "nextAction": "Ouvrir l avis BOAMP, identifier le profil acheteur, telecharger le DCE et verifier les lots menuiserie.",
+      "contact": {
+        "email": "accueil-achats@fortdefrance.fr",
+        "phone": "0596594342",
+        "contactName": "",
+        "buyerCity": "",
+        "buyerPostalCode": "",
+        "buyerProfileUrl": "https://www.achatpublic.com/sdm/ent2/gen/index.jsp"
+      },
+      "notes": "Descripteurs : Ingénierie | Type marche : Services | Procedure : Procédure Ouverte | Email acheteur : accueil-achats@fortdefrance.fr | Tel acheteur : 0596594342 | Profil acheteur : https://www.achatpublic.com/sdm/ent2/gen/index.jsp"
+    },
     {
       "source": "BOAMP / DILA API ouverte",
       "sourceId": "26-118376",
