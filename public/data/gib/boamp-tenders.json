@@ -1,7 +1,7 @@
 {
   "source": "BOAMP / DILA API ouverte",
   "sourceUrl": "https://boamp-datadila.opendatasoft.com/explore/dataset/boamp/api/",
-  "generatedAt": "2026-12-10T00:08:06.974Z",
+  "generatedAt": "2026-12-11T02:40:07.908Z",
   "department": "972",
   "keywords": [
     "menuiserie",
@@ -20,9 +20,35 @@
     "rénovation",
     "second oeuvre"
   ],
-  "totalCount": 6,
-  "count": 6,
+  "totalCount": 7,
+  "count": 7,
   "items": [
+    {
+      "source": "BOAMP / DILA API ouverte",
+      "sourceId": "26-119623",
+      "organism": "Ville de Ducos (972)",
+      "platform": "BOAMP",
+      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119623",
+      "object": "ACCORD-CADRE A BONS DE COMMANDE DE TRAVAUX DE MISE AUX NORMES, DE MAINTENANCE, DE RENOVATION, DE CREATION DES INSTALLATIONS ELECTRIQUES DU PATRIMOINE BATI COMMUNAL.",
+      "lot": "Bâtiment, Electricité (travaux)",
+      "deadline": "2027-01-11",
+      "publishedAt": "2026-12-10",
+      "commune": "Martinique",
+      "visitRequired": "A verifier dans le DCE",
+      "documents": "Avis BOAMP. Telecharger le DCE sur le profil acheteur indique.",
+      "score": 6,
+      "priority": "medium",
+      "nextAction": "Ouvrir l avis BOAMP, identifier le profil acheteur, telecharger le DCE et verifier les lots menuiserie.",
+      "contact": {
+        "email": "commandepublique@mairie-ducos.fr",
+        "phone": "+33 596771818",
+        "contactName": "Service achats/commande-publique",
+        "buyerCity": "Ducos",
+        "buyerPostalCode": "97224",
+        "buyerProfileUrl": "https://www.marches-securises.fr"
+      },
+      "notes": "Descripteurs : Bâtiment, Electricité (travaux) | Type marche : Travaux | Procedure : Procédure Ouverte | Email acheteur : commandepublique@mairie-ducos.fr | Tel acheteur : +33 596771818 | Profil acheteur : https://www.marches-securises.fr"
+    },
     {
       "source": "BOAMP / DILA API ouverte",
       "sourceId": "26-118356",
