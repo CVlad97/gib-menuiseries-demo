@@ -1,7 +1,7 @@
 {
   "source": "GIB prospecting automation queue",
-  "generatedAt": "2026-12-17T15:50:52.130Z",
-  "tenderFeedGeneratedAt": "2026-12-17T15:50:52.003Z",
+  "generatedAt": "2026-12-18T15:48:03.208Z",
+  "tenderFeedGeneratedAt": "2026-12-18T15:48:03.015Z",
   "summary": {
     "totalTenderRows": 5,
     "uniqueQueueItems": 5,
@@ -26,7 +26,7 @@
       "object": "Travaux de réhabilitation du hall des sports Louis Joseph Dogue",
       "lot": "Menuiserie, Couverture, Démolition, Revêtements de sols",
       "deadline": "2026-12-18",
-      "daysUntilDeadline": 2,
+      "daysUntilDeadline": 1,
       "priority": "urgent",
       "score": 8,
       "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113429",
@@ -75,17 +75,17 @@
       "followUps": [
         {
           "label": "J+1",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "action": "Verifier reception ou ouvrir profil acheteur officiel"
         },
         {
           "label": "J+3",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "action": "Relancer si aucune reponse et deadline compatible"
         },
         {
           "label": "J+7",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "action": "Decision go/no-go ou classement"
         }
       ]
@@ -98,7 +98,7 @@
       "object": "ACCORD-CADRE A BONS DE COMMANDE DE TRAVAUX DE MISE AUX NORMES, DE MAINTENANCE, DE RENOVATION, DE CREATION DES INSTALLATIONS ELECTRIQUES DU PATRIMOINE BATI COMMUNAL.",
       "lot": "Bâtiment, Electricité (travaux)",
       "deadline": "2027-01-11",
-      "daysUntilDeadline": 26,
+      "daysUntilDeadline": 25,
       "priority": "medium",
       "score": 6,
       "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119623",
@@ -147,17 +147,17 @@
       "followUps": [
         {
           "label": "J+1",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "action": "Verifier reception ou ouvrir profil acheteur officiel"
         },
         {
           "label": "J+3",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "action": "Relancer si aucune reponse et deadline compatible"
         },
         {
           "label": "J+7",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "action": "Decision go/no-go ou classement"
         }
       ]
@@ -170,7 +170,7 @@
       "object": "Rénovation énergétique, accessibilité et sécurisation de l'hôtel de ville de Bouillante",
       "lot": "Ascenseur, Climatisation, Electricité (travaux), Gros oeuvre",
       "deadline": "2027-01-11",
-      "daysUntilDeadline": 26,
+      "daysUntilDeadline": 25,
       "priority": "medium",
       "score": 6,
       "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118376",
@@ -219,17 +219,17 @@
       "followUps": [
         {
           "label": "J+1",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "action": "Verifier reception ou ouvrir profil acheteur officiel"
         },
         {
           "label": "J+3",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "action": "Relancer si aucune reponse et deadline compatible"
         },
         {
           "label": "J+7",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "action": "Decision go/no-go ou classement"
         }
       ]
@@ -242,7 +242,7 @@
       "object": "Maîtrise d'uvre pour la rénovation du bâtiment E et kiosque du Parc Culturel Aimé Césaire.",
       "lot": "Ingénierie",
       "deadline": "2027-01-11",
-      "daysUntilDeadline": 26,
+      "daysUntilDeadline": 25,
       "priority": "medium",
       "score": 5,
       "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118356",
@@ -291,17 +291,17 @@
       "followUps": [
         {
           "label": "J+1",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "action": "Verifier reception ou ouvrir profil acheteur officiel"
         },
         {
           "label": "J+3",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "action": "Relancer si aucune reponse et deadline compatible"
         },
         {
           "label": "J+7",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "action": "Decision go/no-go ou classement"
         }
       ]
@@ -314,7 +314,7 @@
       "object": "Mpt2026-10 Rénovation lourde énergétique du bâtiment Sciences (S) du Campus de Schoelcher en Martinique - Programme 348 : Te2024-4633",
       "lot": "Gros oeuvre, Charpente, Etanchéité, Ascenseur, Ventilation",
       "deadline": "2027-01-15",
-      "daysUntilDeadline": 30,
+      "daysUntilDeadline": 29,
       "priority": "medium",
       "score": 6,
       "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117820",
@@ -358,17 +358,17 @@
       "followUps": [
         {
           "label": "J+1",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "action": "Verifier reception ou ouvrir profil acheteur officiel"
         },
         {
           "label": "J+3",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "action": "Relancer si aucune reponse et deadline compatible"
         },
         {
           "label": "J+7",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "action": "Decision go/no-go ou classement"
         }
       ]
