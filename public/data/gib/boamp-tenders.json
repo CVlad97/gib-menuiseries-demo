@@ -1,7 +1,7 @@
 {
   "source": "BOAMP / DILA API ouverte",
   "sourceUrl": "https://boamp-datadila.opendatasoft.com/explore/dataset/boamp/api/",
-  "generatedAt": "2026-12-18T15:48:03.015Z",
+  "generatedAt": "2026-12-21T19:02:30.328Z",
   "department": "972",
   "keywords": [
     "menuiserie",
@@ -20,8 +20,8 @@
     "rénovation",
     "second oeuvre"
   ],
-  "totalCount": 5,
-  "count": 5,
+  "totalCount": 4,
+  "count": 4,
   "items": [
     {
       "source": "BOAMP / DILA API ouverte",
@@ -126,32 +126,6 @@
         "buyerProfileUrl": ""
       },
       "notes": "Descripteurs : Gros oeuvre, Charpente, Etanchéité, Ascenseur, Ventilation | Type marche : Travaux | Procedure : Procédure Ouverte | Tel acheteur : +33 590483324"
-    },
-    {
-      "source": "BOAMP / DILA API ouverte",
-      "sourceId": "26-113429",
-      "organism": "Ville de Ducos (972)",
-      "platform": "BOAMP",
-      "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113429",
-      "object": "Travaux de réhabilitation du hall des sports Louis Joseph Dogue",
-      "lot": "Menuiserie, Couverture, Démolition, Revêtements de sols",
-      "deadline": "2026-12-18",
-      "publishedAt": "2026-11-24",
-      "commune": "Martinique",
-      "visitRequired": "A verifier dans le DCE",
-      "documents": "Avis BOAMP. Telecharger le DCE sur le profil acheteur indique.",
-      "score": 8,
-      "priority": "high",
-      "nextAction": "Ouvrir l avis BOAMP, identifier le profil acheteur, telecharger le DCE et verifier les lots menuiserie.",
-      "contact": {
-        "email": "commandepublique@mairie-ducos.fr",
-        "phone": "+33 596771818",
-        "contactName": "",
-        "buyerCity": "",
-        "buyerPostalCode": "",
-        "buyerProfileUrl": "https://www.marches-securises.fr"
-      },
-      "notes": "Descripteurs : Menuiserie, Couverture, Démolition, Revêtements de sols | Type marche : Travaux | Procedure : Procédure Ouverte | Email acheteur : commandepublique@mairie-ducos.fr | Tel acheteur : +33 596771818 | Profil acheteur : https://www.marches-securises.fr"
     }
   ]
 }
