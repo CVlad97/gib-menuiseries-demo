@@ -1,7 +1,7 @@
 {
   "source": "GIB prospecting automation queue",
-  "generatedAt": "2026-12-23T16:40:24.153Z",
-  "tenderFeedGeneratedAt": "2026-12-23T16:40:23.768Z",
+  "generatedAt": "2026-12-24T16:33:15.459Z",
+  "tenderFeedGeneratedAt": "2026-12-24T16:33:15.301Z",
   "summary": {
     "totalTenderRows": 4,
     "uniqueQueueItems": 4,
@@ -26,7 +26,7 @@
       "object": "ACCORD-CADRE A BONS DE COMMANDE DE TRAVAUX DE MISE AUX NORMES, DE MAINTENANCE, DE RENOVATION, DE CREATION DES INSTALLATIONS ELECTRIQUES DU PATRIMOINE BATI COMMUNAL.",
       "lot": "Bâtiment, Electricité (travaux)",
       "deadline": "2027-01-11",
-      "daysUntilDeadline": 20,
+      "daysUntilDeadline": 19,
       "priority": "medium",
       "score": 6,
       "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119623",
@@ -75,17 +75,17 @@
       "followUps": [
         {
           "label": "J+1",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "action": "Verifier reception ou ouvrir profil acheteur officiel"
         },
         {
           "label": "J+3",
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "action": "Relancer si aucune reponse et deadline compatible"
         },
         {
           "label": "J+7",
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "action": "Decision go/no-go ou classement"
         }
       ]
@@ -98,7 +98,7 @@
       "object": "Rénovation énergétique, accessibilité et sécurisation de l'hôtel de ville de Bouillante",
       "lot": "Ascenseur, Climatisation, Electricité (travaux), Gros oeuvre",
       "deadline": "2027-01-11",
-      "daysUntilDeadline": 20,
+      "daysUntilDeadline": 19,
       "priority": "medium",
       "score": 6,
       "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118376",
@@ -147,17 +147,17 @@
       "followUps": [
         {
           "label": "J+1",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "action": "Verifier reception ou ouvrir profil acheteur officiel"
         },
         {
           "label": "J+3",
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "action": "Relancer si aucune reponse et deadline compatible"
         },
         {
           "label": "J+7",
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "action": "Decision go/no-go ou classement"
         }
       ]
@@ -170,7 +170,7 @@
       "object": "Maîtrise d'uvre pour la rénovation du bâtiment E et kiosque du Parc Culturel Aimé Césaire.",
       "lot": "Ingénierie",
       "deadline": "2027-01-11",
-      "daysUntilDeadline": 20,
+      "daysUntilDeadline": 19,
       "priority": "medium",
       "score": 5,
       "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118356",
@@ -219,17 +219,17 @@
       "followUps": [
         {
           "label": "J+1",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "action": "Verifier reception ou ouvrir profil acheteur officiel"
         },
         {
           "label": "J+3",
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "action": "Relancer si aucune reponse et deadline compatible"
         },
         {
           "label": "J+7",
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "action": "Decision go/no-go ou classement"
         }
       ]
@@ -242,7 +242,7 @@
       "object": "Mpt2026-10 Rénovation lourde énergétique du bâtiment Sciences (S) du Campus de Schoelcher en Martinique - Programme 348 : Te2024-4633",
       "lot": "Gros oeuvre, Charpente, Etanchéité, Ascenseur, Ventilation",
       "deadline": "2027-01-15",
-      "daysUntilDeadline": 24,
+      "daysUntilDeadline": 23,
       "priority": "medium",
       "score": 6,
       "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117820",
@@ -286,17 +286,17 @@
       "followUps": [
         {
           "label": "J+1",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "action": "Verifier reception ou ouvrir profil acheteur officiel"
         },
         {
           "label": "J+3",
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "action": "Relancer si aucune reponse et deadline compatible"
         },
         {
           "label": "J+7",
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "action": "Decision go/no-go ou classement"
         }
       ]
